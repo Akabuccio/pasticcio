@@ -1,0 +1,6 @@
+.DS_Store
+.agent
+pasticcio_ferrarese_preview.html
+__pycache__
+*.pyc
+Media/
